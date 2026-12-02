@@ -1,0 +1,6 @@
+{
+  "name": "ONE Protein — Pure Protein, Clean Ingredients",
+  "description": "High-protein, low-sugar dessert-inspired protein bars crafted with 20g grass-fed whey protein and clean ingredients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-display), "Barlow Condensed", Impact, sans-serif;
+  --font-body: var(--font-body), "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Serrated zig-zag wrapper edge matching reference design */
+.serrated-top-white {
+  background-image: linear-gradient(135deg, #ffffff 50%, transparent 50%),
+    linear-gradient(225deg, #ffffff 50%, transparent 50%);
+  background-position: top left;
+  background-size: 20px 14px;
+  background-repeat: repeat-x;
+}
+
+.serrated-bottom-white {
+  background-image: linear-gradient(315deg, #4a2b1d 50%, transparent 50%),
+    linear-gradient(45deg, #4a2b1d 50%, transparent 50%);
+  background-position: bottom left;
+  background-size: 20px 14px;
+  background-repeat: repeat-x;
+}
+
+/* Subtle topographic / trail pattern for brown sections */
+.bg-trail-pattern {
+  background-color: #4a2b1d;
+  background-image: radial-gradient(
+      ellipse at 20% 20%,
+      rgba(255, 107, 0, 0.08) 0%,
+      transparent 55%
+    ),
+    repeating-linear-gradient(
+      -25deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 2px,
+      transparent 2px,
+      transparent 16px
+    );
+}
+
+/* Hard-edged brutalist yellow CTA matching reference */
+.btn-one-yellow {
+  background-color: #ffe600;
+  color: #1c100a;
+  border: 2px solid #1c100a;
+  box-shadow: 0 4px 0 #1c100a;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 150ms ease;
+}
+
+.btn-one-yellow:hover {
+  background-color: #fff04d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #1c100a;
+}
+
+.btn-one-yellow:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #1c100a;
+}
+
+/* Tabular numerals for prices and nutrition facts */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
